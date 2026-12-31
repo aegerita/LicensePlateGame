@@ -94,7 +94,7 @@ test('speech accepts only unambiguous final matches and suggests manual correcti
 
 test('the sharing example matches the game and imports unchanged', () => {
   const game = claim(claim(claim(trip, 0, 'OR'), 1, 'WA'), 0, 'ID');
-  const plan = readFileSync(new URL('../License Plate Game.md', import.meta.url), 'utf8');
+  const plan = readFileSync(new URL('../docs/game-plan.md', import.meta.url), 'utf8');
   const example = plan.split('```markdown')[1].split('```')[0].trim();
   assert.equal(markdown(game), example);
   assert.equal(markdown(importTrip(example)), example);
