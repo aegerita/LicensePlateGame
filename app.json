@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "License Plate Game",
+    "plugins": [
+      ["expo-speech-recognition", {
+        "microphonePermission": "Use the microphone to hear one license plate call at a time.",
+        "speechRecognitionPermission": "Recognize spoken license plate calls on this device."
+      }]
+    ],
+    "slug": "license-plate-game",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.aegerita.licenseplategame",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.aegerita.licenseplategame",
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
